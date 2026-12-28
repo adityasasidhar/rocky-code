@@ -42,6 +42,7 @@ agreeing with each other over a checkout neither of them is accountable for.
 ## The answer
 
 Rocky separates **who writes the patch** from **who is allowed to believe it**.
+The short version is in [the write-up](https://adityasasidhar.github.io/blog/rocky-code-never-trust-the-worker/).
 
 ```text
 Rocky OpenTUI
@@ -531,6 +532,6 @@ each one — because being able to explain the system is the point.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE). Built by [Aditya Sasidhar](https://adityasasidhar.github.io/).
 
 <div align="center"><sub>♫ fist my bump</sub></div>
